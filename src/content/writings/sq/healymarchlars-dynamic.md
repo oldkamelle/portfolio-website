@@ -1,0 +1,1 @@
+S'ka perkthim momentalisht :^[

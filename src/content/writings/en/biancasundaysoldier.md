@@ -1,0 +1,3 @@
+Court being able to carry Bianca so easily, no sweat, cradled between his big arms, that Lars always gets a small fuzzy feeling in his stomach whenever Court moves her from/to her wheelchair. And he definitely catches the way her cheeks also heat up and how she avoids Court's gaze in the moment.
+
+Maybe the two of them even talk about it later. Lars leaning down closer to hear Bianca as they walk back home from the grocery store. "Yeah, he *is* strong," he nods after a moment. His hands are slowly getting clammy on the wheelchair handles as they stew in silence, both now aware of the other's thoughts.

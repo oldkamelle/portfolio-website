@@ -1,76 +1,70 @@
 ---
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { LOCALES } from '../misc/i18n/locales';
-import { getPathWithoutLocale, useTranslations } from '../misc/i18n/utils';
+import { useTranslations } from '../misc/i18n/utils';
+import LanguageSelect from './LanguageSelect.astro';
 
 
 interface Props {
-	currentLang: keyof typeof LOCALES
+	currentLang: keyof typeof LOCALES,
+    currentPath: string
 }
 
-const { currentLang } = Astro.props;
-
-const path = getPathWithoutLocale(Astro.url.pathname, currentLang);
+const { currentLang, currentPath } = Astro.props;
 const translate = useTranslations(currentLang);
+
+const nav = [
+    {
+        url: getRelativeLocaleUrl(currentLang, '/'),
+        title: translate('nav.about')
+    },
+    {
+        url: getRelativeLocaleUrl(currentLang, '/archives/drawings/'),
+        title: translate('nav.illustrations')
+    },
+    {
+        url: getRelativeLocaleUrl(currentLang, '/archives/animatics/'),
+        title: translate('nav.animatics')
+    },
+    {
+        url: getRelativeLocaleUrl(currentLang, '/archives/writings/'),
+        title: translate('nav.writings')
+    },
+];
+
+const cleanPath = (url: String) => url.replace(/\/+$/, '') || '/';
+const cleanCurrentPath = cleanPath(currentPath);
+
+function isLinkActive(url: String) {
+    const cleanUrl = cleanPath(url);
+    return cleanUrl == cleanPath(nav[0].url) ? 
+        cleanCurrentPath === cleanUrl : 
+        cleanCurrentPath.startsWith(cleanUrl);
+}
 ---
 
 <header role="banner">
-    <h1>
-        <span class="title">oldkamelle</span>
-        <span class="tagline">{translate('tagline')}</span>
-    </h1>
-
-    <nav class="on-hover-opacity">
+    <nav>
         <ul>
-            <li><a href="#artworks">{translate('illustrations')}</a></li>
-            <li><a href="#animatics">{translate('animatics')}</a></li>
-        </ul>
-
-        <select aria-label={translate('language')} onchange="window.location.href=this.value">
-            {Object.entries(LOCALES).map(([key, value]) => (
-                <option selected={currentLang == key} value={getRelativeLocaleUrl(key, path)}>
-                    {value.label}
-                </option>
+            {nav.map(link => (
+                <li>
+                    <a class={isLinkActive(link.url) ? "active-link" : ""} href={link.url}>{link.title}</a>
+                </li>
             ))}
-        </select>
+
+        </ul>
     </nav>
 
-    <ul id="socials-list" class="on-hover-opacity">
-        <li><a href="mailto:oldkamelle@gmail.com">{translate('contact')}</a></li>
-        <li><a href="https://www.youtube.com/@oldkamelle">Youtube</a></li>
-        <li><a href="https://www.instagram.com/oldkamelle">Instagram</a></li>
-        <li><a href="https://www.tumblr.com/blog/oldkamelle">Tumblr</a></li>
-    </ul>
+    <LanguageSelect currentLang={currentLang}/>
 </header>
 
 <style>
     header {
-        padding: 2em 2em;
-    }
-
-    h1 {
-        margin-top: 0;
-        margin-right: auto;
-
-        font-size: inherit;
-        font-weight: normal;
-        font-size: large;
-
-        .title {
-            font-weight: bold;
-            font-size: larger;
-        }
-
-        .tagline {
-            font-style: italic;
-        }
-    }
-
-    nav {
+        margin-bottom: 2em;
+        
         display: flex;
-        gap: 1em;
-
-        margin-bottom: 0.4em;
+        justify-content: space-between;
+        gap: 2em;
     }
 
     ul {
@@ -80,6 +74,7 @@ const translate = useTranslations(currentLang);
 
         li {
             display: inline-block;
+            margin-right: 1em;
 
             &::after {
                 content: ' / '
@@ -91,12 +86,8 @@ const translate = useTranslations(currentLang);
         }
     }
 
-    .on-hover-opacity { 
-        width: fit-content;
-        opacity: 0.7;
-
-        &:hover {
-            opacity: 1;
-        }
+    .active-link {
+        color: var(--highlight-color);
+        font-weight: bold;
     }
 </style>

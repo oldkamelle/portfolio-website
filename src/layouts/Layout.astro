@@ -2,7 +2,7 @@
 import NavBar from "../components/NavBar.astro";
 import favicon from "../misc/assets/favicon.png";
 import { LOCALES } from "../misc/i18n/locales";
-import { getRouteLangParam } from "../misc/i18n/utils";
+import { getRouteLangParam, useTranslations } from "../misc/i18n/utils";
 
 
 export function getStaticPaths() {
@@ -14,10 +14,12 @@ export function getStaticPaths() {
 }
 
 interface Props {
-	currentLang: keyof typeof LOCALES
+	currentLang: keyof typeof LOCALES,
+    title?: string
 }
 
-const { currentLang } = Astro.props;
+const { currentLang, title = 'oldkamelle' } = Astro.props;
+const translate = useTranslations(currentLang);
 ---
 
 <!doctype html>
@@ -28,50 +30,50 @@ const { currentLang } = Astro.props;
 		<link rel="icon" type="image/png" href={favicon.src} />
 		<meta name="generator" content={Astro.generator} />
 
-		<meta name="description" content="oldkamelle's portfolio, showcasing illustrations & animatics">
-		<meta name="keywords" content="oldkamelle,artist,traditional artist,digital artist,illustrations,animatics">
-		<title>oldkamelle</title>
+		<meta name="description" content={translate('meta.description')}>
+		<meta name="keywords" content="oldkamelle,artist,traditional artist,illustrations,animatics,writings,fandoms">
+		<title>{title}</title>
 	</head>
 	<body>
-        <NavBar currentLang={currentLang} /> 
+        <NavBar currentLang={currentLang} currentPath={Astro.url.pathname} /> 
 		<slot/>
     </body>
 </html>
 
 <style is:global>
     * {
-		--bg-color: #373037;
-		--text-color: #f2f3f9;
-
+		--highlight-color: #2f072f;
         box-sizing: border-box;
 	}
 
     body {		
 		margin: 0;
+        padding: 2em;
 		font-family: serif;
 
-		background-color: var(--bg-color);
-		color: var(--text-color);
-
-		display: flex;
-		flex-direction: column;
-		min-height: 100vh;
+		background-color: #d0c8d8;
 	}
 
-	a, a:visited {
-        color: inherit;
-    }
-
-	select {
-        font-family: inherit;
-        font-size: inherit;
-        border: none;
-        background-color: var(--text-color);
-        color: var(--bg-color);
-    }
-
-	svg {
-		width: 25px;
-        height: 25px;
+	li {
+		margin: 0.2em 0;
 	}
+
+    a, a:visited {
+        color: #432bab;
+    }
+
+    hr {
+        height: 1px;
+        color: black;
+        background: black;
+        border: 0;
+    }
+
+	hr.text-break {
+		max-width: 6em;
+	}
+
+	[data-multilingual-tooltip] {
+        text-decoration: underline dotted;
+    }
 </style>

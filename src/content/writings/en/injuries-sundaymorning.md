@@ -1,0 +1,21 @@
+No shot is Noah practicing proper safety and using gloves and protective eyewear and whatever else when working/building something. That guy is getting splinters in his hands every other day. Sometimes he doesn’t know until he’s picking up something and it hurts like a motherfucker, and now he’s holding his hand up to the light, grumbling, trying to find where it’s hiding.
+
+He’ll ask Lars if he can help get it out, and Lars always says yes, despite feeling a bit squeamish digging and ripping into Noah’s skin with tweezers, trying to catch something he can barely even see. Noah tries to hide it but cant help tensing up against the pain, feeling bad when Lars apologises at his wincing, and in turn Lars feeling bad about his gloves making it harder to pluck out the splinters.
+
+Splinters are a minor inconvenience, though. They happen, you whine about the pain for a few minutes, and forget about them the next day. But maybe one day, Lars gets back from work and sees Noah’s truck already parked in front of the garage. He takes a moment staring at it through the windshield, hands on the steering wheel despite having parked, thinking about how Noah always comes home at least an hour or two after Lars. When he finally steps out, he’s already trying to catch a look inside through the window as he rushes closer to the garage, not noticing the two pair of footsteps in the snow leading up to the entrance.
+
+Cracking open the door immediately makes his shoulders tense up even tighter. The inside is somewhat dark, the window the only source of light. The quiet seems deliberate and oppressive.
+
+From the entryway, he can see Gus pulling a blanket over Noah, laid down on the bed. Gus is already looking over at Lars, and when he fully turns to talk to him, Lars can see behind him Noah, with a tired, tired expression, turning his head towards Lars.
+
+There’s a pristine, white bandage over Noah’s right eye, a small flimsy medical tape holding it in place.
+
+Gus is already talking, explaining how a small wood chunk got picked up by the circular saw and flew right at Noah’s face, as Lars walks towards the bed, still bundled up in his boots, beanie, and jacket. He sits down, hunching slightly to get a closer look at Noah’s face, Lars’ eyes reddening in the corners. Noah, on the other hand is bone tired, adrenaline long having given way to exhaustion. Now he’s just lazily following Lars’ face with his left eye, feeling shameful for causing such idiotic trouble, for worrying Lars. He swallows before offering a faint, “it’s okay.”
+
+Gus gives a fleeting touch to Lars’ shoulder, trying to get his attention, telling him that Noah’s gonna be okay, doctors’ cleared him for now, he just has to go get another checkup tomorrow for safety. He’s about to start rambling how it was a miracle that Moose had been there when it all happened, delivering some tools to Noah at his workshop, when Lars turns to look at Gus and ask him amid teary eyes if Noah cant see anymore.
+
+And, maybe, Noah won’t be able to really see out his right eye anymore, pupil blown for the rest of time due to the damage. It will always be noticeable, either due to the visual difference between his eyes, or the faltering when he reaches out for something. He’ll have to take drops to keep the eye pressure steady for the rest of his life. And Lars will help him, even remember for Noah when he himself forgets and is already a foot out the door. And Noah won’t care about his safety when he forgets. Instead, the fear on Lars’ face when he calls out to him will be the greatest punishment for his carelessness that day at the workshop, and his carelessness now in their home.
+
+Or maybe, on the slightest off-chance, Noah will get away with just some corneal abrasion, the worst of the consequences being a week of bed-rest and antibiotic drops.
+
+Either way, the topic of Noah forgetting to use his protective gear will be a sore one from then on, one of the main sources of their fights. Those first few weeks back to the workshop, each splinter brought back home makes Lars’ face fall. Maybe Noah will try to get them out himself at the workshop before hopping in his truck? idk, angst, you get the idea.

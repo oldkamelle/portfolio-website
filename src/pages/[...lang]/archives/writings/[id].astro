@@ -1,0 +1,54 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import { LOCALES } from "../../../../misc/i18n/locales";
+import { getRouteLangParam, useTranslations } from "../../../../misc/i18n/utils";
+import { getEntries } from "astro:content";
+import Layout from "../../../../layouts/Layout.astro";
+import type { CollectionEntry } from "astro:content";
+import { render } from "astro:content";
+import { getRelativeLocaleUrl } from "astro:i18n";
+
+export async function getStaticPaths() {
+    const writings = await getCollection("writingMetadatas");
+
+    return Object.keys(LOCALES)
+				 .flatMap(lang => {
+                    return writings.map(writing => ({
+                        params: {id: writing.id, lang: getRouteLangParam(lang)}, 
+                        props: {currentLang: lang, writing}})
+                    )
+				 });
+}
+
+interface Props {
+	currentLang: keyof typeof LOCALES,
+    writing: CollectionEntry<"writingMetadatas">
+}
+
+const {currentLang, writing} = Astro.props;
+
+const body = await getEntry("writings", writing.data.bodies[currentLang].id)
+
+if (!body)
+    throw Error(':^[');
+
+const {Content} = await render(body);
+const translate = useTranslations(currentLang);
+---
+
+<Layout currentLang={currentLang}>
+    <header>
+        <h1 style="margin-bottom: 0.2em;">{writing.data.title[currentLang]}</h1>
+        <p style="margin: 0;">
+            <a href={getRelativeLocaleUrl(currentLang, "/archives/writings/")}>← {translate("return-to-archive")}</a>
+        </p>
+    </header>
+
+    <Content/>
+</Layout>
+
+<style>
+    header {
+        margin-bottom: 2.6em;
+    }
+</style>

@@ -1,0 +1,22 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { LOCALES } from '../misc/i18n/locales';
+import { getPathWithoutLocale, useTranslations } from '../misc/i18n/utils';
+
+interface Props {
+	currentLang: keyof typeof LOCALES
+}
+
+const { currentLang } = Astro.props;
+
+const path = getPathWithoutLocale(Astro.url.pathname, currentLang);
+const translate = useTranslations(currentLang);
+---
+
+<select aria-label={translate('nav.language')} onchange="window.location.href=this.value">
+    {Object.entries(LOCALES).map(([key, value]) => (
+        <option selected={currentLang == key} value={getRelativeLocaleUrl(key, path)}>
+            {value.label}
+        </option>
+    ))}
+</select>

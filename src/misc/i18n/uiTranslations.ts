@@ -2,48 +2,53 @@ export const defaultLang = 'sq';
 
 export const ui: UiTranslations = {
     'sq': {
-        contact: "Kontakt",
-        language: "Gjuha",
+        'meta.description': 'Faqja personale e oldkamelle, që përmban vizatime dhe shkrime vetjake',
 
-        tagline: "Artiste tradicionale & digjitale",
+        'nav.contact': "Kontakt",
+        'nav.language': "Gjuha",
+
+        'portfolio.tagline': "Artiste tradicionale & digjitale",
         
-        portfolio: "Portofoli",
-        illustrations: "Vizatime",
-        animatics: "Animacione",
+        'nav.portfolio': "Portofoli",
+        'nav.about': "Përreth meje",
+        'nav.illustrations': "Vizatime",
+        'nav.animatics': "Animacione",
+        'nav.writings': "Shkrime",
 
-        goods: "Produkte",
-
-        sectionSelection: 'Përzgjidh një seksion',
+        "return-to-archive": "Rikthehu te arkiva",
     },
     'en': {
-        contact: "Contact",
-        language: "Language",
-        
-        tagline: "Traditional & digital artist",
-        
-        portfolio: "Portfolio",
-        illustrations: "Illustrations",
-        animatics: "Animatics",
+        'meta.description': 'oldkamelle\'s personal website, showcasing personal and fandom art and writings',
 
-        goods: "Goods",
+        'nav.contact': "'nav.contact'",
+        'nav.language': "'nav.language'",
+        
+        'portfolio.tagline': "Traditional & digital artist",
+        
+        'nav.portfolio': "Portfolio",
+        'nav.about': "About",
+        'nav.illustrations': "Illustrations",
+        'nav.animatics': "Animatics",
+        'nav.writings': "Drabbles",
 
-        sectionSelection: 'Select a section',
+        "return-to-archive": "Return to archive",
     }
 } as const;
 
 interface UiTranslations {
     [key: string]: {
-        contact: string,
-        language: string,
+        'meta.description': string,
+        'nav.contact': string,
+        'nav.language': string,
 
-        tagline: string,
+        'portfolio.tagline': string,
 
-        portfolio: string,
-        illustrations: string,
-        animatics: string,
+        'nav.portfolio': string,
+        'nav.about': string,
+        'nav.illustrations': string,
+        'nav.animatics': string,
+        'nav.writings': string,
 
-        goods: string,
-
-        sectionSelection: string,
+        'return-to-archive': string,
     }
 }

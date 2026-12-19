@@ -1,0 +1,3 @@
+Lars saving up paychecks, being careful to put them away when Noah isn't around, so he can surprise Noah one morning, right as theyre about to leave the garage for work, by gifting him a pair of the best quality leather gloves he could find./
+He would deliberately use that pair specifically to "strongarm" Noah into using protective gear while he works, even if it's just gloves./
+"Oh, you're not gonna take your gloves?" as Noah is about to head to work, or Lars handing them to him wordlessly, trying to be casual about it, as theyre both putting on their jackets and scarves for the morning. Noah knows what he's doing, and every time he smiles and gives him a peck on the forehead over the wool of the beanie.

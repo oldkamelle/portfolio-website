@@ -1,0 +1,25 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import { LOCALES } from "../../../misc/i18n/locales";
+import { getRouteLangParam } from "../../../misc/i18n/utils";
+
+export function getStaticPaths() {
+	return Object.keys(LOCALES)
+				 .map(lang => ({
+					params: { lang: getRouteLangParam(lang) },
+					props: { currentLang: lang }
+				 }));
+}
+
+interface Props {
+	currentLang: keyof typeof LOCALES
+}
+
+const { currentLang } = Astro.props;
+---
+
+<Layout title="oldkamelle's animatics" currentLang={currentLang}>
+	<main>
+		<p>animatics</p>
+	</main>
+</Layout>

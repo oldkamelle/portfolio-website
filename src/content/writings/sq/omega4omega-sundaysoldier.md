@@ -1,0 +1,1 @@
+Per momentin nuk ka perkthim te ketij artikulli :^[

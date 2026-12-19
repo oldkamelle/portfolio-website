@@ -1,0 +1,61 @@
+Court having been on suppressants for so long, coupled with his long years of training and working as Sierra, it all has rendered him completely out of touch with his secondary instincts. When he finally comes off the suppressants after Lars’ continuous worrying (maybe he even is there for one of Lars’ panic attacks over it) and Claire’s insistent pushing, he has to frustratingly relearn the notions of it all over again. Whatever memories and prior knowledge bubble up just add to the frustration by highlighting the incongruence between what he remembers his actions and efforts must be, and what he ends up performing in the moment.
+
+<hr class="text-break"/>
+
+Court has to relearn to control his scent. He suddenly catches whiff of it a few days after putting the suppressants away for good, and is now annoyingly aware of it as if being aware of his own breathing. It doesn’t help that the first week or two he catches his emotions getting the better of him as well.\
+His face remains relatively stoic, a small furrow in his brows or a quiet smile sometimes present as normal, as he steps closer to Lars with his posture straightened up taller whenever a broad figure passes by them in the grocery store, or as he stands out in the snow in just a loaned sweater to gaze at Claire helping Lars with chopping wood. He remains focused until his own smell hits him and he’s now suddenly aware of his own ridiculousness and tries to course correct, to quiet his thoughts back to a lull, without being too obvious.
+
+Claire mostly uses this to poke fun at him, but doesn’t say anything when Court uses his scent to comfort her. It’s a routine that starts building after a hard day at school, a gloomy scent seemingly stuck to her, and Court takes a moment to try and not let it set him too visibly on edge as well. He thinks of Lars, of his brothers, in a shoddy attempt at steadying his scent, and inadvertently ends up enveloping the small kitchen with calming pheromones.
+
+Lars, on the other hand, doesn’t comment on it. Growing up alone in a house that big, especially after Gus left, he never properly received the physical touch or the pheromone interaction his childhood required. So Lars’ scent is generally weak, as if trapped beneath his skin, only becoming more apparent when under stronger emotions. He can’t help the solace he feels in witnessing Court also struggle with it.\
+He also quite enjoys how raw and juvenilely strong the emotions in Court’s scent are. Lars just tries to keep himself level-headed when he feels his own breathing deepen and mellow at Court’s sheepish and euphoric pheromones whenever Lars rushes to hold open doors for him or hands him his blanket to keep away the cold.\
+When Lars first grabs his hand to hold it inside his own jacket pocket, safe from the harsh, biting wind that day, his nose hurts from the intense adoration naked in Court’s scent. With Court now also able to feel the full impact of Lars’ answering pheromones, they’re both blushing like mad.
+
+<hr class="text-break"/>
+
+Court has no idea how to nest. And Lars isn’t fairing any better with his small, lackluster collection of three articles of his mother’s old clothing, an old hand-me-down flannel from Gus, and two pillows. Neither of them were taught how to make a nest. But at least Lars always had that aching feeling inside that pushed him towards the act, despite the pitiful results. And now Court is slowly starting to develop that pain as well, frustrated at the whines he needs to keep trapped in his chest.
+
+They’ve nested together before Court dropped the suppressants, even before they formally got together. The first time came about after an overbearing workday for Lars, who sheepishly started pulling some of his mother’s shirts from the dresser. He was arranging the blankets and pillows on the bed when he asked Court over his shoulder if he wanted to add something. Court took a moment before reaching for a sweater Lars loaned him that still held his scent, not wanting to upset Lars if he gave nothing. He felt a twinge in his chest at the sight of himself in the nest as well.\
+When they first settled into the nest together, they were still hesitant, but the comfort of safety had Lars purring not long after their heads hit the pillows. Court could feel the pull too, half lidded eyes wandering over the relaxation and vulnerability visible all over Lars’ face, eyes closed and head buried down between his own shoulders.\
+So Court started purring too. It was a small sound, intentionally easy to miss, but Lars’ ears perked up immediately. Lars couldn’t help the way his leg inched closer towards Court’s, still not touching, but noticeably closer.
+
+They’ve nested before, but Court always simply followed Lars along, never actively changing the nest to make it theirs, never acting as more than another comfort item in Lars’ nest, greedily accepting the proximity and the warmth. Now, with the suppressants gone, Court reluctantly indulges himself in adding another blanket or Lars’ sweater from the top of the dirty clothes hamper when Lars is busy in the kitchen, neither saying anything about the busier nest when they settle in for the night.\
+Lars just pushes his clothing items closer to Court’s pillow, while pulling Court’s clothing right under his own pillow, intensifying the haze in their heads even more, before falling asleep purring in low, deep tones that almost rumble the bed.
+
+Whenever Claire can’t seem to fall asleep at night, she carefully slips out of the pink room, all the way downstairs and outside, to slink into the garage. Court’s eyes immediately open at the front door creaking, and, seeing Claire, slowly scoots closer to Lars to leave space for Claire, not wanting to alarm Lars with the new presence when he wakes up in the morning. Claire barely has time to curl up under Court’s chin before their combined purring lulls her to sleep immediately.
+
+<hr class="text-break"/>
+
+No suppressants also means heats, and his first few are agony, as his body tries to adjust back to a healthy baseline. Court can’t even tell when his first heat is coming up, his secondary instincts long forgotten in lieu of being a readily compliant machine, so he puts up with days-long headaches, random heat flares, and a drowsiness that leaves him groggy and irritated whether he follows it into a nap or not. He’s back to shielding Lars with his body whenever someone passes by them during shopping, and even accompanying Claire right to the school gate.\
+What is awaiting him dawns on Court only when he wakes up in pain due to stomach cramps. He’s staring up at the ceiling, an ache settled on his lower back that has his entire body on a dull, simmering discomfort. Focused on breathing through it, waiting for the moment it will subside, he doesn’t notice Lars stir awake, nose twisting at the distress clouding over the usual scent of the small garage.\
+“What’s wrong?” Lars’ eyes are wide, despite the bleariness of sleep still evident in his messy hair and dried drool on his cheek, as he sits up on his elbows.\
+“Nothing.”\
+“Court?”\
+Court picks up on Lars’ fear the moment it starts to permeate the air. He forces himself to wiggle closer to Lars, eyes locked on his, as he tries to soothe him, “Everything’s ok, I’m fine. It’s all good.”\
+“What- what’s wrong?”
+
+Court probably would want to somehow keep the entire heat to himself, not only not to burden Lars, but also terrified of going through such a incapacitating vulnerability with others around. But with Lars’ eyes still glued on his face, shoulders hunched towards his ears despite Court’s attempt to soften his pheromones, he is pushed by a deep need constricting his chest to fully soothe his mate. He can’t nuzzle Lars, can’t tuck his head against his neck, but he can still soothe him.
+“My heat is coming. Not today, but soon.”
+
+Lars stares for a moment longer before dropping his head on the pillow, letting out a small shaky sigh.
+
+“I’m sorry,” Court supplies weakly. The pain in his back and stomach persist, but now they fail to compare to the ache nestling at the bottom of his ribs at having scared his mate. He feels the need to apologise, to kiss him until he squirms, to keep him in the nest, safe, to devour him whole so they can finally be close enough to satiate Court’s needs.\
+After a moment of scrunching his eyes closed, Lars pulls his head up, head tilted towards Court’s direction without meeting his eyes. “Does it hurt a lot?”\
+Court takes a moment before his eyes fall from Lars’ eyes down to his to cheek. “A bit. I’m fine.”
+
+Lars asks him what he needs for his heat but is reminded of the reality of the situation when Court murmurs that he doesn’t know. So he turns to telling him about his own heats, cheeks slowly flushing as he recounts his need for the nest, extra bedsheets to help keep the mattress relatively clean, and extra pillows in lieu of toys. He tries to distract himself from his embarrassment by checking the shelves by the headboard for any spare condoms.\
+Court nods along wordlessly, eyes moving about Lars’ face as he tries to quell the pit in his stomach. Heats are not exactly new territory for them, Court having stuck by to help with Lars’ last heat at his request, but with the roles now reversed, all he can think about are the vague memories of the fragility his body would be locked in, the safety of the heavy solitary confinement cell door doing nothing to keep the officers on the other side from commenting on his smell and whines.
+
+“Can I take your gloves?” Lars’ question cuts through his thoughts, “so I can help you during it…”\
+They stare at each other for a moment. Court takes a deep breath, before finally giving a small nod. “Okay.”\
+Lars nods back, then leans down for a small, quick peck.
+
+They take the next few days leading up to it wordlessly preparing. Lars makes sure to rotate through several different sweaters and shirts to sheepishly add onto the nest, all the while pulling overtime to finish his tasks at work before taking a one week leave.\
+Court, meanwhile, tries to spend every free minute near Claire, reflexively scenting her whenever she hugs him before and after school. While helping wash the plates one night, he asks Karin if she can look over Claire while he’s in heat, make sure she’s not doing anything extraneous, even asking to check her pulse to ensure the pacemaker is working fine. He feels the ridiculousness of being so overtly worried, but focuses on the consolation of Karin’s assurances.
+
+The heat wrecks havoc on Court’s body. There’s a warmth trapped beneath his skin that has sweat clinging uncomfortably to his skin, and the height of his orgasms, more often than not, are marred by pain, his gut as if stabbed in pain as his cock spurts pitifully.\
+Lars tries to stay focused on helping Court through it all, the nerves along his hand and arm burning as he keeps hammering his gloved fingers inside Court, the small patch of skin visible from where he’s tucked his pants and underwear under his balls stinging as it slaps against Court’s backside with each rut of his cock inside his hole. But with Court’s pheromones drowning the garage, the smell of his slick, the wet squelching sounds and broken moans, Lars can’t help whining in Court’s mouth, feeling his own hole clench and leak in arousal.
+
+Every time he’s close, Court mindlessly chants Lars’ name in rough grunts as the rising pleasure morphs into pain, holding onto Lars’ forearm with a bruising grip. After the first few dozen orgasms, the general pain is worsened by the pain of Lars not being enough, neither his fingers nor his cock able to fully satiate his needs. He can’t help the mindless whines of frustration and pleas to Lars for more, the distress and pain clear in his scent too. And Lars can’t help the frown on his face, trying to release calming pheromones despite the pang in his chest, to bury his face in Court’s neck despite the sting, anything to make up for the fact he cannot give Court the one thing that would actually help him.
+
+They might need to reconsider their approach for next time.
