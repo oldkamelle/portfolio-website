@@ -1,0 +1,1 @@
+Bazuar në episodin 191 te Jardi (anglisht, "The Yard")

@@ -18,14 +18,12 @@ interface Props {
 	currentLang: keyof typeof LOCALES
 }
 
-const writings = await getCollection("writingMetadatas");
-const taggedWritings = await Promise.all(
-	writings.map(async (writing) => {
+const writings = await Promise.all(
+	(await getCollection("writingMetadatas")).map(async (writing) => {
 		const tags = writing.data.tags ? await getEntries(writing.data.tags) : [];
 		writing.data.tags = tags;
 		return writing;
-	})
-);
+	}));
 
 const { currentLang } = Astro.props;
 const translate = useTranslations(currentLang);
@@ -34,14 +32,14 @@ const translate = useTranslations(currentLang);
 <Layout title="oldkamelle's drabbles" currentLang={currentLang}>
 	<main>
 		<ul>
-			{taggedWritings.map(e => (
+			{writings.map(work => (
 				<li>
 					<div>
 						<p style="margin: 0;">
-							<a href={getRelativeLocaleUrl(currentLang, `/archives/writings/${e.id}/`)}>{e.data.title[currentLang] ?? "sdfsfd"}</a>
+							<a href={getRelativeLocaleUrl(currentLang, `/archives/writings/${work.id}/`)}>{work.data.title[currentLang]}</a>
 						</p>
 						<div class="article-tag-container">
-							{e.data.tags.map(tag => (
+							{work.data.tags.map(tag => (
 								<p class="article-tag">{tag.data[currentLang]}</p>
 							))}
 						</div>

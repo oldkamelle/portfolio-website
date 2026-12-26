@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "Në djall vaftë koha",
+        "en": "Damned be the timelines"
+    },
+    "created_at": "2022-03-01",
+    "tags": ["og_art"],
+    "artworks": [
+        {
+            "img_url": "eueypktjgq6ayujff0oi",
+            "alt": {
+                "sq": "Vizatim i dy vajzave të ulura në bar duke parë njëra-tjetrën, njëra shtrirë me kokën në prehrin e tjetrës, ndërsa vajza tjetër mban një çadër",
+                "en": "Artwork with two women sitting on grass and looking at each other, one is laying down with her head in the other's lap, while the other woman holds an umbrella"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

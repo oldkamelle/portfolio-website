@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "I djersitur",
+        "en": "Sweating"
+    },
+    "created_at": "2024-12-29",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "artworks/fsntolubsmkrv4jojpbu",
+            "alt": {
+                "sq": "Demoman nga \"Team Fortress 2\" duke tërhequr të brendshmet nga djersa",
+                "en": "Demoman from Team Fortress 2 picking out his underwear from sweat",
+                "is_marked_for_portofolio": true
+            }
+        }
+    ]
+}

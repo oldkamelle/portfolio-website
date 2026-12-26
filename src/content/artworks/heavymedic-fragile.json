@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "\"Faleminderit për dashurinë, faleminderit për zemrën\"",
+        "en": "\"Thank you for your love, thank you for the heart\""
+    },
+    "created_at": "2023-07-03",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "wape6gvrkxcpmyusdjo4",
+            "alt": {
+                "sq": "Vizatim i Mjekut dhe Hevi nga \"Team Fortress 2\" në laboratorin e Mjekut, ku Mjeku po mban zemrën e Hevit",
+                "en": "Artwork of Medic and Heavy from Team Fortress 2 in Medic's lab, where Medic is holding Heavy's heart as they nuzzle"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+The title is based on the explanation from a [Tom Scott video](https://www.youtube.com/watch?v=X6NJkWbM1xk).

@@ -1,0 +1,1 @@
+Këto janë të bazuara në shfaqjen "Quo Vadis", që m'u shfaq për herë të parë në YouTube. Vidjoja origjinale nuk është më aty, por mund të gjendet përsëri te [Arkiva e Internetit](https://archive.org/details/quo-vadis-teater-shqiptar) (anglisht: "the Internet Archive").

@@ -1,0 +1,52 @@
+{
+    "title": {
+        "sq": "Quo Vadis",
+        "en": "Quo Vadis"
+    },
+    "tags": ["gen_fanart"],
+    "description": {
+        "sq": "sq/quo-vadis",
+        "en": "en/quo-vadis"
+    },
+    "created_at": "2025-09-06",
+    "artworks": [
+        {
+            "img_url": "quo_vadis_1.5_y4fbpr",
+            "alt": {
+                "sq": "Vizatim me bojëra uji i dy personazheve duke folur, ndërkohë që një i tretë shikon tutje",
+                "en": "Watercolor drawing of two characters talking while a third is looking away"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "quo_vadis_2.5_ygwavf",
+            "alt": {
+                "sq": "Vizatim me bojëra uji i një personazhi duke menduar thellë, ndërkohë që një i dytë dëgjon me vëmendje e anticipim",
+                "en": "Watercolor drawing of a character thinking outloud, while another listens intently with anticipation"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "quo_vadis_3.5_rpuf4i",
+            "alt": {
+                "sq": "Vizatim me bojëra uji i një personazhi me mimikë të zymtë dhe një tjetër duke e parë me gëzim",
+                "en": "Watercolor drawing of a troubled character and another one looking at him in joy"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "Detektivi_Mullen_1_dlbbud",
+            "alt": {
+                "sq": "Poza të ndryshme të të njëjtit personazh nga \"Quo Vadis\" të vizatuara me bojëra uji",
+                "en": "Different poses of the same character from \"Quo Vadis\" drawn in watercolor"
+            }
+        },
+        {
+            "img_url": "Quo_Vadis_wfs0ml",
+            "alt": {
+                "sq": "Vizatim me laps i tre personazheve nga teatri \"Quo Vadis\"",
+                "en": "Pencil drawing of three characters from the \"Quo Vadis\" play"
+            }
+        }
+    ]
+}

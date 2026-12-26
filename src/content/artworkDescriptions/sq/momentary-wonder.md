@@ -1,0 +1,1 @@
+Pjesë e një shkëmbimi vizatimesh me një shokë

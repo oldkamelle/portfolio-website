@@ -1,0 +1,22 @@
+{
+    "title": {
+        "sq": "Ludvig Kirbi",
+        "en": "Kirby Ludwig"
+    },
+    "created_at": "2025-03-31",
+    "description": {
+        "sq": "sq/kirby-ludwig",
+        "en": "en/kirby-ludwig"
+    },
+    "tags": ["gen_fanart"],
+    "artworks": [
+        {
+            "img_url": "artworks/cx75zpmmbb1gtuodpzoq",
+            "alt": {
+                "sq": "Ludvig Kirbi ulur në karrigen e tij në Jard (anglisht, The Yard) me një kanaçe në dorë",
+                "en": "Kirby Ludwig seated in his chair in \"The Yard\", with a Redbull can in his hand"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

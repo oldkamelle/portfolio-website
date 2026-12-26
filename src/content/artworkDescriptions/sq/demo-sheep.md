@@ -1,0 +1,1 @@
+Bazuar në artikullin kozmetik "Bleating Bonnie" në "Team Fortress 2"

@@ -1,0 +1,17 @@
+{
+    "title": {
+        "sq": "I frikshëm",
+        "en": "Scary"
+    },
+    "tags": ["tss"],
+    "created_at": "2019-07-17",
+    "artworks": [
+        {
+            "img_url": "artworks/dy8xquqhzddyxzskvyt2",
+            "alt": {
+                "sq": "Faqe e gjatë komiku ku Janusi nga Sendërs Sajds (anglisht, Sanders Sides) përkrah Remusin",
+                "en": "Long comic where Janus from Sanders Sides supports Remus"
+            }
+        }
+    ]
+}

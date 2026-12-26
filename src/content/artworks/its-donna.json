@@ -1,0 +1,39 @@
+{
+    "title": {
+        "sq": "\"Hej, jam unë, Dona!\"",
+        "en": "\"Hey, it's Donna!\""
+    },
+    "created_at": "2022-10-16",
+    "tags": ["gen_fanart"],
+    "artworks": [
+        {
+            "img_url": "wg5k3zu15xymvkh2v4wr",
+            "alt": {
+                "sq": "Vizatime me stilolaps të Donës ulur këmbë mbi këmbë duke folur në një telefon të vjetër, dhe Dona e zemëruar me duart lart",
+                "en": "Pen drawings of Donna answering a rotary phone while seated, one leg over the other, and Donna frustrated with her hands up"
+            }
+        },
+        {
+            "img_url": "jr062oulmh4apaonep7d",
+            "alt": {
+                "sq": "Vizatim me stilolaps i Donës, e ulur në një kolltuk e zemëruar, duke bërtitur \"Ti s'je mbesa ime!\"",
+                "en": "Pen drawing of Donna, sitting up on an armchair in anger, yelling \"You're not my niece!\""
+            }
+        },
+        {
+            "img_url": "dbfx9quzinoprtwqio10",
+            "alt": {
+                "sq": "Vizatim me stilolaps i një fotografie të Donës me mbesën e saj, KjutiSinderella (anglisht, QtCinderella). Fotoja mbart shënimin \"Me mbesën time\"",
+                "en": "Pen drawing of a photo of Donna and her niece, QtCinderella. The photo is marked with \"With my niece\""
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "bwpyxrnosfkpnfneedap",
+            "alt": {
+                "sq": "Vizatim i Donës që i bërtet KjutiSinderellës, e cila po qesh",
+                "en": "Doodle of Donna yelling at QtCinderella, who is laughing"
+            }
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "title": {
+        "sq": "\"Sadopak fare?\"",
+        "en": "\"Even a little bit?\""
+    },
+    "description": {
+        "sq": "sq/even-a-little-bit",
+        "en": "en/even-a-little-bit"
+    },
+    "created_at": "2023-02-25",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "a189sss2mrviz43m6md4",
+            "alt": {
+                "sq": "Vizatim i Spiunit dhe Snajperit nga \"Team Fortress 2\" ulur brenda furgonit të Snajperit, me Spiunin që vështron Snajperin me një buzëqeshje ndërkohë që mban një gotë me shkrimin \"#1\" kokë poshtë në tryezë",
+                "en": "Artwork of Spy and Sniper from \"Team Fortress 2\" sitting inside Sniper's van, with Spy looking at Sniper with a smile while holding a \"#1\" mug upside down on the table"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "slblvoynrrmlsqazf689",
+            "alt": {
+                "sq": "Vizatimi i mëparshëm, me fokus tani vetëm te gota",
+                "en": "Identical artwork as the previous one, with only the mug is focus"
+            }
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "Vaki",
+        "en": "Buying the farm"
+    },
+    "created_at": "2021-12-27",
+    "tags": ["og_art"],
+    "artworks": [
+        {
+            "img_url": "tazm8clt9zxipjbf15u0",
+            "alt": {
+                "sq": "Vizatim i 3 personave që ecin në rresht, e para me një shprehje neutrale, e dyta me një fytyrë të lodhur dhe e treta me një buzëqeshje",
+                "en": "Artwork of 3 people walking in a line, the first with a neutral expression, the second with a tired face, and the third with a smile"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

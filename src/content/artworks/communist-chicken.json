@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "Pula komuniste",
+        "en": "Communist chicken"
+    },
+    "created_at": "2023-02-28",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "artworks/siilyqak9gktrumacjm0",
+            "alt": {
+                "sq": "Skauti nga \"Team Fortress 2\" (anglisht) duke tundur dorën në dhimbje nga kafshimi i pulës, ndërkohë që Hevi vrapon të shpëtojë pulën",
+                "en": "Scout from Team Fortress 2 shaking his hand in pain from a bite while Heavy runs to save the chicken"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

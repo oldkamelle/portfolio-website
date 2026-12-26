@@ -1,0 +1,39 @@
+{
+    "title": {
+        "sq": "Makth i vazhdueshëm",
+        "en": "Unrelenting nightmare"
+    },
+    "created_at": "2022-09-15",
+    "tags": ["tss"],
+    "artworks": [
+        {
+            "img_url": "artworks/kwjqhpgkmxlk4re74l3s",
+            "alt": {
+                "sq": "Janusi nga Sendërs Sajds (anglisht, Sanders Sides) duke zgjatur duart në dridhje drejt dikujt në dëshpërim",
+                "en": "Janus from Sanders Sides stumbling, then extending his hands towards someone in desperation",
+                "is_marked_for_portfolio": true
+            }
+        },
+        {
+            "img_url": "artworks/kn70kxdj03hveqofmbgh",
+            "alt": {
+                "sq": "Virgjili duke vështruar Janusin e dëshpëruar në heshtje",
+                "en": "Virgil staring at a despairing Janus in silence"
+            }
+        },
+        {
+            "img_url": "artworks/wqn2ewjdhzftetjq6pyz",
+            "alt": {
+                "sq": "Janusi duke u përpjekur të çalojë drejt Virgjilit",
+                "en": "Janus trying to walk towards Virgil"
+            }
+        },
+        {
+            "img_url": "artworks/hxvjuepw2uz5zisfrywv",
+            "alt": {
+                "sq": "Remusi duke vështruar në heshtje Janusin të fryrë nga qarjet",
+                "en": "Remus staring silently at Janus' puffy face from crying"
+            }
+        }
+    ]
+}

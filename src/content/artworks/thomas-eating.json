@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "\"Të lutem, Tomas, ti e di që duhet të hash diçka\"",
+        "en": "\"Please, Thomas, you know you have to eat something\""
+    },
+    "created_at": "2021-08-15",
+    "tags": ["tss"],
+    "artworks": [
+        {
+            "img_url": "ndur6n2ueghbkvr67dik",
+            "alt": {
+                "sq": "Vizatim i Tomasit nga Sendërs Sajds (anglisht, Sanders Sides) i dëshpëruar përpara një pjate me supë, ndërkohë që Logani qëndron pranë tij i shqetësuar",
+                "en": "Artwork of Thomas from Sanders Sides dejected in front of a bowl of soup, while Logan is standing next to him concerned"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

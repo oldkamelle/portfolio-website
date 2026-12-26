@@ -1,0 +1,21 @@
+{
+    "title": {
+        "sq": "Mahnitje e përkohshme",
+        "en": "Momentary wonder"
+    },
+    "created_at": "2022-03-12",
+    "description": {
+        "sq": "sq/momentary-wonder",
+        "en": "en/momentary-wonder"
+    },
+    "tags": ["og_art"],
+    "artworks": [
+        {
+            "img_url": "artworks/d6yci8zcthvgpkyvmprn",
+            "alt": {
+                "sq": "Vajzë në veshje futuriste duke parë me habi drejt vëzhguesit",
+                "en": "Retro futuristic girl looking at the viewer in wonder"
+            }
+        }
+    ]
+}

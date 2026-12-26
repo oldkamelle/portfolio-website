@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "\"A ta provoj pak?\"",
+        "en": "\"Can I try it?\""
+    },
+    "created_at": "2021-07-31",
+    "tags": ["og_art"],
+    "artworks": [
+        {
+            "img_url": "artworks/svvpicerkefrn0yfpurj",
+            "alt": {
+                "sq": "Një vajzë që vështron nga larg dy persona në një bisedë",
+                "en": "A girl looking at two people conversing from afar"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

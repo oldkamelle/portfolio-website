@@ -1,0 +1,1 @@
+Titulli vjen nga një vidjo e [Tom Skotit](https://www.youtube.com/watch?v=X6NJkWbM1xk).

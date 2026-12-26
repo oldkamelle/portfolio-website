@@ -4,11 +4,23 @@
         "en": "RGCU"
     },
     "tss": {
-        "sq": "Senders Sajds",
+        "sq": "Sendërs Sajds",
         "en": "Sanders Sides"
     },
     "sherlock": {
         "sq": "Sherlok Holms",
         "en": "Sherlock Holmes"
+    },
+    "gen_fanart": {
+        "sq": "",
+        "en": "Generic fanart"
+    },
+    "og_art": {
+        "sq": "Art origjinal",
+        "en": "Original art"
+    },
+    "tf2": {
+        "sq": "TF2",
+        "en": "TF2"
     }
 }

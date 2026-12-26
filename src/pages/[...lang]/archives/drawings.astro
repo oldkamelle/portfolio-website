@@ -1,7 +1,8 @@
 ---
+import { getCollection, getEntries, getEntry, render } from "astro:content";
 import Layout from "../../../layouts/Layout.astro";
 import { LOCALES } from "../../../misc/i18n/locales";
-import { getRouteLangParam } from "../../../misc/i18n/utils";
+import { getRouteLangParam, useTranslations } from "../../../misc/i18n/utils";
 
 export function getStaticPaths() {
 	return Object.keys(LOCALES)
@@ -16,10 +17,94 @@ interface Props {
 }
 
 const { currentLang } = Astro.props;
+const translate = useTranslations(currentLang);
+
+const artworks = await Promise.all(
+	(await getCollection("artworks"))
+		.sort((a, b) => b.data.created_at.valueOf() - a.data.created_at.valueOf())
+		.map(async (artwork) => {
+			const tags = artwork.data.tags ? await getEntries(artwork.data.tags) : [];
+			const description = artwork.data.description?.[currentLang] ? await getEntry(artwork.data.description[currentLang]) : null;
+
+			let DescriptionContent = null;
+
+			if (!!description) {
+				const {Content} = await render(description);
+				DescriptionContent = Content;
+			}
+
+			return {
+				...artwork,
+				data: {
+					...artwork.data, 
+					title: `${artwork.data.title[currentLang]} (${artwork.data.created_at.toLocaleDateString("en-GB")})`, 
+					tags
+				},
+				DescriptionContent
+			};
+		})
+	);
+
+const portfolio = (await getCollection("artworks", ({data}) => data.artworks.some(e => e.is_marked_for_portfolio))).sort((a, b) => b.data.created_at.valueOf() - a.data.created_at.valueOf());
+
+const artworkImageBaseLink = 'https://res.cloudinary.com/oldkamelle/image/upload/w_400'
 ---
 
 <Layout title="oldkamelle's art" currentLang={currentLang}>
-	<main>
-		<p>art</p>
+	<main aria-label={translate("nav.illustrations")}>
+		{
+			artworks.map(work => (
+				<article>
+					<header>
+						{
+							!work.DescriptionContent ? (
+								<p style="margin: 0;">{work.data.title}</p>
+							) : (
+								<details>
+									<summary>{work.data.title}</summary>
+									<work.DescriptionContent/>
+								</details>
+							)
+						}
+					</header>
+
+					<div class="artworks-container">
+						{work.data.artworks.map(art => (
+							<img src={`${artworkImageBaseLink}/${art.img_url}.avif`}/>
+						))}
+					</div>
+				</article>
+			))
+		}
 	</main>
 </Layout>
+
+<style>
+
+	article {
+		color: white;
+		background-color: var(--highlight-color);
+		margin-bottom: 2em;
+		padding: 1.4em;
+
+		header {
+			margin-bottom: 1em;
+
+			::details-content {
+				margin-left: 2em;
+			}
+		}
+	}
+
+	.artworks-container {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.2em;
+		justify-content: center;
+		align-items: center;
+
+		img {
+			max-width: 25em;
+		}
+	}
+</style>

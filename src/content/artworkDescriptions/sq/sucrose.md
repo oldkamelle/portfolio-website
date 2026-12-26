@@ -1,0 +1,1 @@
+Pjesë e një shkëmbim arti me një shokë

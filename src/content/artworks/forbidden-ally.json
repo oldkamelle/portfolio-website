@@ -1,0 +1,18 @@
+{
+    "title": {
+        "sq": "Aleati i ndaluar",
+        "en": "The forbidden ally"
+    },
+    "created_at": "2021-06-24",
+    "tags": ["tss"],
+    "artworks": [
+        {
+            "img_url": "artworks/ecrtwtigpjkkvniezlxq",
+            "alt": {
+                "sq": "Janusi Sendërs Sajds (anglisht, Sanders Sides) përkulur para vëzhguesit, duke i ofruar një mollë",
+                "en": "Janus from Sanders Sides bowing to the viewer, offering them an apple"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "title": {
+        "sq": "Faqorja",
+        "en": "Flask"
+    },
+    "created_at": "2021-05-23",
+    "tags": ["tss"],
+    "artworks": [
+        {
+            "img_url": "artworks/ygtjh5aisovxeumaha2f",
+            "alt": {
+                "sq": "Remusi nga Sendërs Sajds (anglisht, Sanders Sides) duke pirë nga një faqore me pipë",
+                "en": "Remus from Sanders Sides drinking from a flask using a straw"
+            }
+        }
+    ]
+}

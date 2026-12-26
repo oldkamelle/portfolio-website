@@ -1,0 +1,26 @@
+{
+    "title": {
+        "sq": "Inxhinieri korçar",
+        "en": "Korçar Engineer"
+    },
+    "created_at": "2025-02-13",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "artworks/qs4csp4okga2oe32qpdn",
+            "alt": {
+                "sq": "Portret me bojëra uji i Inxhinierit nga \"Team Fortress 2\" duke mbajtur një shishe birre \"Korça\"",
+                "en": "Watercolor bust of Engineer from Team Fortress 2 looking off to the side while holding a bottle of beer"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "artworks/rjngpxis1lmztmxatfid",
+            "alt": {
+                "sq": "Inxhinieri, Hevi, dhe Shembësi (anglisht, Demoman) nga \"Team Fortress 2\" duke ngrënë kërnacka",
+                "en": "Engineer, Heavy, and Demoman from Team Fortress 2 eating kërnacka"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "title": {
+        "sq": "Ojosekonda",
+        "en": "Onosecond"
+    },
+    "description": {
+        "sq": "sq/onosecond",
+        "en": "en/onosecond"
+    },
+    "created_at": "2021-09-30",
+    "tags": ["og_art"],
+    "artworks": [
+        {
+            "img_url": "artworks/zxtycnxvecfjwsije2ub",
+            "alt": {
+                "sq": "Dy personazhe në mes të një zënke, kur njëri bërtet diçka që ndërpret gjithçka",
+                "en": "Two characters in a middle of a fight, when one yells something that halts everything"
+            }
+        }
+    ]
+}

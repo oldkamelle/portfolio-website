@@ -1,0 +1,22 @@
+{
+    "title": {
+        "sq": "Sakaroza",
+        "en": "Sucrose"
+    },
+    "created_at": "2021-07-20",
+    "tags": ["gen_fanart"],
+    "description": {
+        "sq": "sq/sucrose",
+        "en": "en/sucrose"
+    },
+    "artworks": [
+        {
+            "img_url": "artworks/l17dx6uwih7x7rb8lz9l",
+            "alt": {
+                "sq": "Portret me bojëra uji i Sakarozës nga Genshin Impakt (anglisht, Genshin Impact)",
+                "en": "Watercolor bust of Sucrose from Genshin Impact"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}

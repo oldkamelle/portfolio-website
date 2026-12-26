@@ -1,0 +1,17 @@
+{
+    "title": {
+        "sq": "I qetë",
+        "en": "Calm"
+    },
+    "created_at": "2024-12-21",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "artworks/czceetjhqntteqhth6pw",
+            "alt": {
+                "sq": "Skauti nga \"Team Fortress 2\" me një prej fëmijëve të tij duke fjetur në divan",
+                "en": "Scout from \"Team Fortress 2 \" holding one of his kids as they sleep on the couch"
+            }
+        }
+    ]
+}

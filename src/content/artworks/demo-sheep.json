@@ -1,0 +1,51 @@
+{
+    "title": {
+        "sq": "Shokë për kokë",
+        "en": "Companion"
+    },
+    "description": {
+        "sq": "sq/demo-sheep",
+        "en": "en/demo-sheep"
+    },
+    "created_at": "2022-12-25",
+    "tags": ["tf2"],
+    "artworks": [
+        {
+            "img_url": "qxkitpuv38zntucllb7i",
+            "alt": {
+                "sq": "Shembësi (anglisht, Demoman) nga \"Team Fortress 2\" shtrirë në një fushë pranë një deleje të vogël",
+                "en": "Demoman from \"Team Fortress 2\" laying down in a field next to a small sheep"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "gh2996cy4ztbxczwqujh",
+            "alt": {
+                "sq": "I njëjti vizatim si i mëparshmi, po me perspektivë me Shembësin përpara, i cili flet me delen",
+                "en": "Same artwork as the previous one, but with a perspective of behind Demoman, who is talking to the sheep"
+            }
+        },
+        {
+            "img_url": "nnodblp974jqgxbkbkpw",
+            "alt": {
+                "sq": "Shembësi (anglisht, Demoman) që mban delen në një krah, duke tërhequr kapuçin që delja po kafshon, ndërkohë që ai bërtet \"Oj, djalosh!\"",
+                "en": "Demoman holding the sheep in one arm, pulling at a beanie the sheep is biting, as he yells \"Oy, lad!\""
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "qwibyo9lqpp51bp4xkzy",
+            "alt": {
+                "sq": "Vizatim i Skautit duke buzëqeshur në mënyrë arrogante, ndjekur nga vizatim i Skautit kapur befasisht nga delja që i kërcen lumturisht mbi supin e tij",
+                "en": "Artwork of a cocky Scout, followed by him getting caught off guard by the sheep happily jumping on his shoulder"
+            }
+        },
+        {
+            "img_url": "m7gvbej9lmsvawf7sanf",
+            "alt": {
+                "sq": "Vizatim i Skautit duke i bërtitur Shembësit (anglisht, Demoman), i cili është i konfuzuar, \"Dreqi e marrtë, Shembës! Kontrolloje delen tënde!\"",
+                "en": "Artwork of Scout yelling at a confused Demoman \"Goddamit Demo! Contain your damn sheep!\""
+            }
+        }
+    ]
+}

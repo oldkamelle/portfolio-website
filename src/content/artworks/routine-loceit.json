@@ -1,0 +1,26 @@
+{
+    "title": {
+        "sq": "Rutinë",
+        "en": "Routine"
+    },
+    "created_at": "2022-03-15",
+    "tags": ["tss"],
+    "artworks": [
+        {
+            "img_url": "artworks/y54ju5kbwyruzq6hvyjp",
+            "alt": {
+                "sq": "Janusi nga Sendërs Sajds (anglisht, Sanders Sides) ngritur në krevat duke përqafuar Loganin nga mbrapa",
+                "en": "Janus from Sanders Sides sitting up in bed, hugging Logan from behind"
+            },
+            "is_marked_for_portfolio": true
+        },
+        {
+            "img_url": "artworks/yhwfeb7jx98mdaluhr8r",
+            "alt": {
+                "sq": "Janusi dhe Logani nga Sendërs Sajds (anglisht, Sanders Sides) duke u bërë gati për mëngjesin",
+                "en": "Janus and Logan from Sanders Sides getting ready for the morning"
+            },
+            "is_marked_for_portfolio": true
+        }
+    ]
+}
